@@ -1,0 +1,32 @@
+{
+  "name": "regexp-is-intraline",
+  "repository": "github:fabiospampinato/regexp-is-intraline",
+  "description": "A function that tells you whether a RegExp is confined to the line it's executed on or not.",
+  "license": "MIT",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "exports": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "clean": "tsex clean",
+    "compile": "tsex compile",
+    "compile:watch": "tsex compile --watch",
+    "test": "tsex test",
+    "test:watch": "tsex test --watch",
+    "prepublishOnly": "tsex prepare"
+  },
+  "keywords": [
+    "regexp",
+    "is",
+    "intraline"
+  ],
+  "dependencies": {
+    "regexp-simple-parser": "^0.1.1"
+  },
+  "devDependencies": {
+    "fava": "^0.3.5",
+    "tsex": "^4.0.2",
+    "typescript": "^5.9.3"
+  }
+}
