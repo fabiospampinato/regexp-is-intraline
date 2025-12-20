@@ -14,7 +14,7 @@ const canNodeMatchNewline = ( node: Node | NodeCharacterClassChild, flags: strin
 
     return false;
 
-  } else if ( type === 'alternative' || type === 'disjunction' ) {
+  } else if ( type === 'alternative' || type === 'disjunction' || type === 'character-class-disjunction' ) {
 
     return node.children.some ( node => canNodeMatchNewline ( node, flags, newline ) );
 

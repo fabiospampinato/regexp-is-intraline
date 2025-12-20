@@ -85,6 +85,20 @@ describe ( 'RegExp Is Intraline', it => {
 
   });
 
+  it ( 'handles character class disjuctions, inside positive class', t => {
+
+    t.false ( isIntraline ( /[\q{\r}]/v ) );
+    t.false ( isIntraline ( /[\q{\n}]/v ) );
+    t.false ( isIntraline ( /[\q{a|\r}]/v ) );
+    t.false ( isIntraline ( /[\q{a|\n}]/v ) );
+    t.false ( isIntraline ( /[\q{\r|\n}]/v ) );
+
+    t.true ( isIntraline ( /[\q{}]/v ) );
+    t.true ( isIntraline ( /[\q{a}]/v ) );
+    t.true ( isIntraline ( /[\q{a|b}]/v ) );
+
+  });
+
   it ( 'handles newlines, inside alternatives', t => {
 
     t.false ( isIntraline ( /a\n/ ) );
