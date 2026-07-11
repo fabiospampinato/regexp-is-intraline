@@ -22,7 +22,7 @@
     "intraline"
   ],
   "dependencies": {
-    "regexp-simple-parser": "^0.2.0"
+    "regexp-simple-parser": "^0.3.0"
   },
   "devDependencies": {
     "fava": "^0.3.5",

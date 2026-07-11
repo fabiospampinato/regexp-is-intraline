@@ -93,9 +93,17 @@ describe ( 'RegExp Is Intraline', it => {
     t.false ( isIntraline ( /[\q{a|\n}]/v ) );
     t.false ( isIntraline ( /[\q{\r|\n}]/v ) );
 
+    t.false ( isIntraline ( /[\q{a\r}]/v ) );
+    t.false ( isIntraline ( /[\q{a\n}]/v ) );
+    t.false ( isIntraline ( /[\q{a|a\r}]/v ) );
+    t.false ( isIntraline ( /[\q{a|a\n}]/v ) );
+    t.false ( isIntraline ( /[\q{a\r|a\n}]/v ) );
+
     t.true ( isIntraline ( /[\q{}]/v ) );
     t.true ( isIntraline ( /[\q{a}]/v ) );
     t.true ( isIntraline ( /[\q{a|b}]/v ) );
+    t.true ( isIntraline ( /[\q{a|}]/v ) );
+    t.true ( isIntraline ( /[\q{|a}]/v ) );
 
   });
 
