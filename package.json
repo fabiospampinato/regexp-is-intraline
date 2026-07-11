@@ -3,7 +3,7 @@
   "repository": "github:fabiospampinato/regexp-is-intraline",
   "description": "A function that tells you whether a RegExp is confined to the line it's executed on or not.",
   "license": "MIT",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "module",
   "main": "dist/index.js",
   "exports": "./dist/index.js",
