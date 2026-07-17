@@ -1,12 +1,12 @@
 
 /* IMPORT */
 
-import type {Node, NodeCharacterClassChild} from 'regexp-simple-parser';
+import type {Node} from 'regexp-simple-parser';
 import type {CR, LF} from './types';
 
 /* MAIN */
 
-const canNodeMatchNewline = ( node: Node | NodeCharacterClassChild, flags: string, newline: CR | LF ): boolean => {
+const canNodeMatchNewline = ( node: Node, flags: string, newline: CR | LF ): boolean => {
 
   const {type} = node;
 
